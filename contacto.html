@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contacto</title>
+    <link rel="stylesheet" href="estilos.css">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        .hero_container{
+            width: 100vw;
+            height: 100vh;
+
+            display: flex;
+            flex-direction: column; 
+        }
+        .contenido-central {
+            flex-grow: 1; /* Le dice a esta sección: "Estírate y ocupa todo el espacio que sobre" */
+            
+            /* Opcional: Centrar el texto de una línea vertical y horizontalmente */
+            display: flex;
+            justify-content:left;
+            align-items:flex-start;
+            padding: 20px;
+            background-color: #f4f4f4;
+        }
+    </style>
+</head>
+<body>
+    <div class="hero_container">
+        <nav class="menu-navegacion">
+            <ul>
+                <li><a href="index.html">Inicio</a></li>
+                <li><a href="#">Sitios Turísticos</a></li>
+                <li><a href="#">Historia</a></li>
+                <li><a href="contacto.html">Contacto</a></li>
+            </ul>
+        </nav>
+        <div class="contenido-central">
+        <br><br>
+        
+            <h2>Página de Contacto</h2> 
+        </div>
+        <footer>
+            <p>&copy; 2026 - Todos los derechos reservados.</p>
+            <p>Autor: webmaster@gmail.com</p>
+            <div class="redes-sociales">
+                <a href="#" class="icono">🎵 TikTok</a>
+                <a href="#" class="icono">📸 Instagram</a>
+                <a href="#" class="icono">𝕏 X-Twitter</a>
+            </div>
+        </footer>
+    </div>
+</body>
+</html>

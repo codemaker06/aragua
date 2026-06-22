@@ -1,0 +1,99 @@
+/* Estilos Generales */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #f4f7f6;
+    color: #333;
+    line-height: 1.6;
+}
+
+/* Menú Horizontal de Navegación */
+.menu-navegacion {
+    background-color: #1a4a6e;
+    padding: 10px 0;
+}
+
+.menu-navegacion ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    justify-content: center; /* Centra las opciones horizontalmente */
+}
+
+.menu-navegacion li {
+    margin: 0 15px;
+}
+
+.menu-navegacion a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    transition: color 0.3s;
+}
+
+.menu-navegacion a:hover {
+    color: #ffd700; /* Efecto al pasar el mouse (color dorado) */
+}
+
+/* Contenido */
+.contenido {
+    max-width: 800px;
+    margin: 20px auto;
+    padding: 20px;
+    background-color: white;
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+    border-radius: 8px;
+}
+
+h1 {
+    text-align: center;
+    color: #1a4a6e;
+}
+
+/* Centrado de la Imagen */
+.contenedor-imagen {
+    display: flex;
+    justify-content: center;
+    margin: 20px 0;
+}
+
+.contenedor-imagen img {
+    border-radius: 8px;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+}
+
+p {
+    text-align: justify;
+    margin-bottom: 15px;
+}
+
+/* Pie de Página */
+footer {
+    background-color: #222;
+    color: white;
+    text-align: center;
+    padding: 20px 0;
+    margin-top: 40px;
+}
+
+footer p {
+    text-align: center;
+    margin: 5px 0;
+}
+
+.redes-sociales {
+    margin-top: 10px;
+}
+
+.redes-sociales a {
+    color: #ffd700;
+    text-decoration: none;
+    margin: 0 10px;
+    font-size: 0.9em;
+}
+
+.redes-sociales a:hover {
+    text-decoration: underline;
+}
